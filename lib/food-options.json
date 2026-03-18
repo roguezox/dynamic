@@ -1,0 +1,135 @@
+{
+  "30a": [
+    "I skip it",
+    "poha/upma/pongal",
+    "idli",
+    "Overnight Oats",
+    "toast or sandwich",
+    "paratha",
+    "Aloo poori",
+    "dosa",
+    "chilla",
+    "Protein shake",
+    "sprouts chaat"
+  ],
+  "30b": [
+    "I skip it",
+    "poha/upma/pongal",
+    "idli",
+    "overnight oats",
+    "scrambled eggs/ anda bhurjee",
+    "idiyappam with chicken/mutton stew",
+    "Paratha",
+    "dosa",
+    "chilla",
+    "protein shake",
+    "egg roll"
+  ],
+  "30c": [
+    "I skip it",
+    "poha/upma/pongal",
+    "idli",
+    "Overnight Oats",
+    "toast or sandwich",
+    "paratha",
+    "Aloo poori",
+    "dosa",
+    "chilla",
+    "Protein shake",
+    "sprouts chaat",
+    "egg roll"
+  ],
+  "30d": [
+    "I skip it",
+    "poha",
+    "upma",
+    "idli/dosa",
+    "chilla",
+    "Protein shake",
+    "avocado toast",
+    "sprouts chaat"
+  ],
+  "31a": [
+    "Dal, Sabzi + rice/roti",
+    "Chana/Rajma/Chole curry with choice of carbs",
+    "Paneer/Soya chunks gravy item + choice of carbs",
+    "Wet sabzi + roti/rice",
+    "Veg pulao + protein side (paneer, soya chunks)",
+    "kadhi chawal",
+    "Grilled tofu / paneer with choice of carbs",
+    "pasta",
+    "Boiled rajma/chole mexican bowl"
+  ],
+  "31b": [
+    "chicken curry + choice of carbs",
+    "Grilled meat (chicken/mutton/fish) with choice of carbs",
+    "Dal, Sabzi + rice/roti",
+    "rajma/chole chawal",
+    "stir fried meat + veggies",
+    "egg/chicken fried rice",
+    "fish curry + choice of carbs",
+    "Meat based pasta"
+  ],
+  "31c": [
+    "Dal, Sabzi + rice/roti",
+    "rajma/chole chawal",
+    "Paneer/Soya chunks gravy item + choice of carbs",
+    "Veg pulao + protein side (paneer, soya chunks)",
+    "Egg curry + choice of roti",
+    "Wet sabzi + roti/rice + egg side",
+    "pasta"
+  ],
+  "31d": [
+    "Dal, Sabzi + rice/roti",
+    "rajma/chole chawal",
+    "Wet sabzi + roti/rice",
+    "Veg pulao + protein side (tofu, soya chunks)",
+    "tofu/Soya chunks gravy item + choice of carbs",
+    "Sambhar + rice",
+    "fried rice",
+    "pasta",
+    "Boiled rajma/chole mexican bowl"
+  ],
+  "32a": [
+    "Same as lunch",
+    "Chana/Rajma/Chole curry with choice of carbs",
+    "Paneer/Soya chunks gravy item + choice of carbs",
+    "Wet sabzi + roti/rice",
+    "Veg pulao + protein side (paneer, soya chunks)",
+    "kadhi chawal",
+    "Grilled tofu / paneer with choice of carbs",
+    "pasta",
+    "Boiled rajma/chole mexican bowl"
+  ],
+  "32b": [
+    "Same as lunch",
+    "chicken curry + choice of carbs",
+    "Grilled meat (chicken/mutton/fish) with choice of carbs",
+    "chicken/mutton biryani",
+    "rajma/chole chawal",
+    "stir fried meat + veggies",
+    "egg/chicken fried rice",
+    "fish curry + choice of carbs",
+    "Meat based pasta"
+  ],
+  "32c": [
+    "Same as lunch",
+    "rajma/chole chawal",
+    "Paneer/Soya chunks gravy item + choice of carbs",
+    "Veg pulao + protein side (paneer, soya chunks)",
+    "Egg curry + choice of roti",
+    "Wet sabzi + roti/rice + egg side",
+    "pasta"
+  ],
+  "32d": [
+    "Same as lunch",
+    "rajma/chole chawal",
+    "Wet sabzi + roti/rice",
+    "Veg pulao + protein side (tofu, soya chunks)",
+    "tofu/Soya chunks gravy item + choice of carbs",
+    "Sambhar + rice",
+    "fried rice",
+    "pasta",
+    "Boiled rajma/chole mexican bowl"
+  ]
+}

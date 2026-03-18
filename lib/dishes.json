@@ -1,0 +1,6525 @@
+[
+  {
+    "name": "Poha",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "BREAKFAST/LUNCH/DINNER",
+    "prep": "10 minutes",
+    "cook": "15 minutes",
+    "codes": [
+      "30a",
+      "30b",
+      "30c",
+      "30d"
+    ],
+    "options": [
+      "poha/upma/pongal",
+      "poha/upma/pongal",
+      "poha/upma/pongal",
+      "poha"
+    ]
+  },
+  {
+    "name": "upma",
+    "cuisine": "South Indian",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "BREAKFAST/LUNCH/DINNER",
+    "prep": "10 minutes",
+    "cook": "15 minutes",
+    "codes": [
+      "30a",
+      "30b",
+      "30c",
+      "30d"
+    ],
+    "options": [
+      "poha/upma/pongal",
+      "poha/upma/pongal",
+      "poha/upma/pongal",
+      "upma"
+    ]
+  },
+  {
+    "name": "vermicelli",
+    "cuisine": "South Indian",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "10 minutes",
+    "cook": "15 minutes",
+    "codes": [
+      "30a",
+      "30b",
+      "30c",
+      "30d"
+    ],
+    "options": [
+      "poha/upma/pongal",
+      "poha/upma/pongal",
+      "poha/upma/pongal",
+      "upma"
+    ]
+  },
+  {
+    "name": "idli",
+    "cuisine": "South Indian",
+    "preference": "vegan",
+    "protein": "NONE_LOW",
+    "time": "BREAKFAST/SNACK",
+    "prep": "8-12 hours (for soaking and fermenting)",
+    "cook": "15 minutes (for steaming)",
+    "codes": [
+      "30a",
+      "30b",
+      "30c",
+      "30d"
+    ],
+    "options": [
+      "idli",
+      "idli",
+      "idli",
+      "idli/dosa"
+    ]
+  },
+  {
+    "name": "Overnight oats",
+    "cuisine": "Italian",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "BREAKFAST",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "30a",
+      "30b",
+      "30c"
+    ],
+    "options": [
+      "Overnight Oats",
+      "overnight oats",
+      "Overnight Oats"
+    ]
+  },
+  {
+    "name": "Overnight protein oats",
+    "cuisine": "Italian",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "BREAKFAST",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "30a",
+      "30b",
+      "30c"
+    ],
+    "options": [
+      "Overnight Oats",
+      "overnight oats",
+      "Overnight Oats"
+    ]
+  },
+  {
+    "name": "french toast",
+    "cuisine": "Italian",
+    "preference": "eggetarian",
+    "protein": "NONE_LOW",
+    "time": "BREAKFAST/SNACK",
+    "prep": "10 minutes",
+    "cook": "10 minutes",
+    "codes": [
+      "30a",
+      "30c"
+    ],
+    "options": [
+      "toast or sandwich",
+      "toast or sandwich"
+    ]
+  },
+  {
+    "name": "Butter chicken",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/DINNER",
+    "prep": "30 minutes",
+    "cook": "35 minutes",
+    "codes": [
+      "31b",
+      "32b",
+      "32b"
+    ],
+    "options": [
+      "chicken curry + choice of carbs",
+      "chicken curry + choice of carbs",
+      ""
+    ]
+  },
+  {
+    "name": "chicken tikka masala",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/DINNER",
+    "prep": "60 minutes (including marination time)",
+    "cook": "30 minutes",
+    "codes": [
+      "31b",
+      "32b",
+      "32b"
+    ],
+    "options": [
+      "Grilled meat (chicken/mutton/fish) with choice of carbs",
+      "Grilled meat (chicken/mutton/fish) with choice of carbs",
+      "chicken curry + choice of carbs"
+    ]
+  },
+  {
+    "name": "chicken changezi",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/DINNER",
+    "prep": "60 minutes (including marination time)",
+    "cook": "50 minutes",
+    "codes": [
+      "31b",
+      "32b",
+      "32b"
+    ],
+    "options": [
+      "chicken curry + choice of carbs",
+      "chicken curry + choice of carbs",
+      ""
+    ]
+  },
+  {
+    "name": "chicken manchurian dry",
+    "cuisine": "Indo-Chinese",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/DINNER",
+    "prep": "30 minutes (plus marinating time)",
+    "cook": "15 minutes",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "laal maas",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "non_vegetarian",
+    "protein": "MUTTON",
+    "time": "LUNCH/DINNER",
+    "prep": "30 minutes",
+    "cook": "2 hours",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "mutton cooker curry",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "non_vegetarian",
+    "protein": "MUTTON",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "andhra chicken biryani",
+    "cuisine": "Andhra Hyderabade",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/DINNER",
+    "prep": "30 minutes (plus marination time)",
+    "cook": "45 minutes",
+    "codes": [
+      "32b"
+    ],
+    "options": [
+      "chicken/mutton biryani"
+    ]
+  },
+  {
+    "name": "andra mutton biryani",
+    "cuisine": "Andhra Hyderabade",
+    "preference": "non_vegetarian",
+    "protein": "MUTTON",
+    "time": "LUNCH/DINNER",
+    "prep": "60 minutes (including marination)",
+    "cook": "45 minutes",
+    "codes": [
+      "32b"
+    ],
+    "options": [
+      "chicken/mutton biryani"
+    ]
+  },
+  {
+    "name": "ambur star chicken biryani",
+    "cuisine": "South Indian",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "32b"
+    ],
+    "options": [
+      "chicken/mutton biryani"
+    ]
+  },
+  {
+    "name": "old delhi style butter chicken",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31b",
+      "32b",
+      "32b"
+    ],
+    "options": [
+      "chicken curry + choice of carbs",
+      "chicken curry + choice of carbs",
+      ""
+    ]
+  },
+  {
+    "name": "dal tadka",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "LEGUMES",
+    "time": "LUNCH/DINNER",
+    "prep": "30 minutes (includes soaking time)",
+    "cook": "35 minutes",
+    "codes": [
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "dal pappu",
+    "cuisine": "Andhra Hyderabade",
+    "preference": "vegetarian",
+    "protein": "LEGUMES",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "chana dal fry",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "LEGUMES",
+    "time": "LUNCH/DINNER",
+    "prep": "30 minutes (excluding soaking time)",
+    "cook": "40-50 minutes",
+    "codes": [
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "32a",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Chana/Rajma/Chole curry with choice of carbs",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Chana/Rajma/Chole curry with choice of carbs",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "black dal fry",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "LEGUMES",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "maa ki daal",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "LEGUMES",
+    "time": "LUNCH/DINNER",
+    "prep": "10 minutes (excluding soaking time)",
+    "cook": "60 minutes (including dal cooking and tempering)",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "dal makhani hotel style",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "LEGUMES",
+    "time": "LUNCH/DINNER",
+    "prep": "30 minutes (excluding soaking time)",
+    "cook": "60 minutes",
+    "codes": [
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "chole bhature",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "LEGUMES",
+    "time": "BREAKFAST/LUNCH/DINNER",
+    "prep": "30 minutes (excluding soaking time for chickpeas)",
+    "cook": "30 minutes",
+    "codes": [
+      "31a",
+      "32a",
+      "32a"
+    ],
+    "options": [
+      "Chana/Rajma/Chole curry with choice of carbs",
+      "Chana/Rajma/Chole curry with choice of carbs",
+      ""
+    ]
+  },
+  {
+    "name": "chole chawal",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "LEGUMES",
+    "time": "LUNCH/DINNER",
+    "prep": "15 minutes (plus soaking time for chickpeas)",
+    "cook": "40-50 minutes",
+    "codes": [
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "32a",
+      "32b",
+      "32c",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Chana/Rajma/Chole curry with choice of carbs",
+      "rajma/chole chawal",
+      "rajma/chole chawal",
+      "rajma/chole chawal",
+      "Chana/Rajma/Chole curry with choice of carbs",
+      "rajma/chole chawal",
+      "rajma/chole chawal",
+      "rajma/chole chawal",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "chole kulche",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "LEGUMES",
+    "time": "BREAKFAST/LUNCH/DINNER",
+    "prep": "30 minutes (excluding soaking time)",
+    "cook": "45 minutes",
+    "codes": [
+      "31a",
+      "32a",
+      "32a"
+    ],
+    "options": [
+      "Chana/Rajma/Chole curry with choice of carbs",
+      "Chana/Rajma/Chole curry with choice of carbs",
+      ""
+    ]
+  },
+  {
+    "name": "chana chaat",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegan",
+    "protein": "LEGUMES",
+    "time": "LUNCH/SNACK",
+    "prep": "15 minutes (excluding soaking and boiling chickpeas)",
+    "cook": "15 minutes",
+    "codes": [
+      "31a",
+      "32a",
+      "32a"
+    ],
+    "options": [
+      "Chana/Rajma/Chole curry with choice of carbs",
+      "Chana/Rajma/Chole curry with choice of carbs",
+      ""
+    ]
+  },
+  {
+    "name": "aloo tikki chaat",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/SNACK",
+    "prep": "20 minutes",
+    "cook": "20 minutes",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "Millet noodles",
+    "cuisine": "Indo-Chinese",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER/SNACK",
+    "prep": "",
+    "cook": "",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "palak paneer",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "PANEER_DAIRY",
+    "time": "LUNCH/DINNER",
+    "prep": "15 minutes",
+    "cook": "20 minutes",
+    "codes": [
+      "31a",
+      "31c",
+      "32a",
+      "32c",
+      "32a",
+      "32c"
+    ],
+    "options": [
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "aloo gobhi",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "15 minutes",
+    "cook": "20 minutes",
+    "codes": [
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "bhindi ki sabzi",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "karele ki sabzi",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegan",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "20 minutes",
+    "cook": "30 minutes",
+    "codes": [
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "dal chawal",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "LEGUMES",
+    "time": "LUNCH/DINNER",
+    "prep": "30 minutes",
+    "cook": "40 minutes",
+    "codes": [
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "mix veg",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "dum aloo",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "15 minutes",
+    "cook": "40 minutes",
+    "codes": [
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "aloo matar",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "10 minutes",
+    "cook": "30 minutes",
+    "codes": [
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "boneless chicken curry",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/DINNER",
+    "prep": "15 minutes",
+    "cook": "40 minutes",
+    "codes": [
+      "31b",
+      "32b",
+      "32b"
+    ],
+    "options": [
+      "chicken curry + choice of carbs",
+      "chicken curry + choice of carbs",
+      ""
+    ]
+  },
+  {
+    "name": "in bone chicken curry",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/DINNER",
+    "prep": "15 minutes",
+    "cook": "40 minutes",
+    "codes": [
+      "31b",
+      "32b",
+      "32b"
+    ],
+    "options": [
+      "chicken curry + choice of carbs",
+      "chicken curry + choice of carbs",
+      ""
+    ]
+  },
+  {
+    "name": "pao bhaji",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER/SNACK",
+    "prep": "15 minutes",
+    "cook": "30 minutes",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "saag mutton",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "non_vegetarian",
+    "protein": "MUTTON",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "baigan ka bharta",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "15 minutes",
+    "cook": "30 minutes",
+    "codes": [
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "anda curry",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "eggetarian",
+    "protein": "EGGS",
+    "time": "LUNCH/DINNER",
+    "prep": "15 minutes",
+    "cook": "30 minutes",
+    "codes": [
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "anda bhurjee",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "eggetarian",
+    "protein": "EGGS",
+    "time": "BREAKFAST/SNACK",
+    "prep": "10 minutes",
+    "cook": "15 minutes",
+    "codes": [
+      "30b"
+    ],
+    "options": [
+      "scrambled eggs/ anda bhurjee"
+    ]
+  },
+  {
+    "name": "paneer bhurjee",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "PANEER_DAIRY",
+    "time": "BREAKFAST/SNACK",
+    "prep": "10 minutes",
+    "cook": "15 minutes",
+    "codes": [
+      "31a",
+      "31c",
+      "32a",
+      "32c",
+      "32a",
+      "32c"
+    ],
+    "options": [
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "chicken burger",
+    "cuisine": "Italian",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/SNACK",
+    "prep": "20 minutes",
+    "cook": "15 minutes",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "lamb burger",
+    "cuisine": "Italian",
+    "preference": "non_vegetarian",
+    "protein": "MUTTON",
+    "time": "LUNCH/SNACK",
+    "prep": "",
+    "cook": "",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "beef smash burger",
+    "cuisine": "Italian",
+    "preference": "non_vegetarian",
+    "protein": "MUTTON",
+    "time": "LUNCH/SNACK",
+    "prep": "",
+    "cook": "",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "kerala beef curry",
+    "cuisine": "Kerala/Malabar",
+    "preference": "non_vegetarian",
+    "protein": "MUTTON",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "mutton stew",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "non_vegetarian",
+    "protein": "MUTTON",
+    "time": "LUNCH/DINNER",
+    "prep": "15 minutes",
+    "cook": "120 minutes",
+    "codes": [
+      "30b"
+    ],
+    "options": [
+      "idiyappam with chicken/mutton stew"
+    ]
+  },
+  {
+    "name": "buffalo stew",
+    "cuisine": "Kerala/Malabar",
+    "preference": "non_vegetarian",
+    "protein": "MUTTON",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "beef stew",
+    "cuisine": "Italian",
+    "preference": "non_vegetarian",
+    "protein": "MUTTON",
+    "time": "LUNCH/DINNER",
+    "prep": "15 minutes",
+    "cook": "2 hours",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "veg pulao",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "10 minutes",
+    "cook": "30 minutes",
+    "codes": [
+      "31a",
+      "31c",
+      "32a",
+      "32c",
+      "32a",
+      "32c"
+    ],
+    "options": [
+      "Veg pulao + protein side (paneer, soya chunks)",
+      "Veg pulao + protein side (paneer, soya chunks)",
+      "Veg pulao + protein side (paneer, soya chunks)",
+      "Veg pulao + protein side (paneer, soya chunks)",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "soya paneer pulao",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "TOFU_SOY",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31c",
+      "31d",
+      "32a",
+      "32c",
+      "32d",
+      "32a",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Veg pulao + protein side (paneer, soya chunks)",
+      "Veg pulao + protein side (paneer, soya chunks)",
+      "Veg pulao + protein side (tofu, soya chunks)",
+      "Veg pulao + protein side (paneer, soya chunks)",
+      "Veg pulao + protein side (paneer, soya chunks)",
+      "Veg pulao + protein side (tofu, soya chunks)",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "low fat paneer pulao",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "PANEER_DAIRY",
+    "time": "LUNCH/DINNER",
+    "prep": "30 minutes",
+    "cook": "20 minutes",
+    "codes": [
+      "31a",
+      "31c",
+      "32a",
+      "32c",
+      "32a",
+      "32c"
+    ],
+    "options": [
+      "Veg pulao + protein side (paneer, soya chunks)",
+      "Veg pulao + protein side (paneer, soya chunks)",
+      "Veg pulao + protein side (paneer, soya chunks)",
+      "Veg pulao + protein side (paneer, soya chunks)",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "bharwa bhindi",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "matar tamatar aloo",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "aloo paratha",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "BREAKFAST/LUNCH",
+    "prep": "20 minutes",
+    "cook": "30 minutes",
+    "codes": [
+      "30a",
+      "30b",
+      "30c"
+    ],
+    "options": [
+      "paratha",
+      "Paratha",
+      "paratha"
+    ]
+  },
+  {
+    "name": "gobhi paratha",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "BREAKFAST/SNACK",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "30a",
+      "30b",
+      "30c"
+    ],
+    "options": [
+      "paratha",
+      "Paratha",
+      "paratha"
+    ]
+  },
+  {
+    "name": "paneer paratha",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "PANEER_DAIRY",
+    "time": "BREAKFAST/LUNCH/DINNER",
+    "prep": "20 minutes",
+    "cook": "30 minutes",
+    "codes": [
+      "30a",
+      "30b",
+      "30c"
+    ],
+    "options": [
+      "paratha",
+      "Paratha",
+      "paratha"
+    ]
+  },
+  {
+    "name": "mooli parahta",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "BREAKFAST/LUNCH",
+    "prep": "20 minutes",
+    "cook": "30 minutes",
+    "codes": [
+      "30a",
+      "30b",
+      "30c"
+    ],
+    "options": [
+      "paratha",
+      "Paratha",
+      "paratha"
+    ]
+  },
+  {
+    "name": "poori aloo",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "BREAKFAST/LUNCH",
+    "prep": "30 minutes",
+    "cook": "20 minutes",
+    "codes": [
+      "30a",
+      "30c"
+    ],
+    "options": [
+      "Aloo poori",
+      "Aloo poori"
+    ]
+  },
+  {
+    "name": "bread omlette",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "eggetarian",
+    "protein": "EGGS",
+    "time": "BREAKFAST/SNACK",
+    "prep": "10 minutes",
+    "cook": "10 minutes",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "veg sandwich",
+    "cuisine": "Italian",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "BREAKFAST/SNACK",
+    "prep": "15 minutes",
+    "cook": "0 minutes (raw preparation)",
+    "codes": [
+      "30a",
+      "30c"
+    ],
+    "options": [
+      "toast or sandwich",
+      "toast or sandwich"
+    ]
+  },
+  {
+    "name": "grilled cheese sandwich",
+    "cuisine": "Italian",
+    "preference": "vegetarian",
+    "protein": "PANEER_DAIRY",
+    "time": "BREAKFAST/SNACK",
+    "prep": "10 minutes",
+    "cook": "8 minutes",
+    "codes": [
+      "30a",
+      "30c"
+    ],
+    "options": [
+      "toast or sandwich",
+      "toast or sandwich"
+    ]
+  },
+  {
+    "name": "rajma chawal",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "LEGUMES",
+    "time": "LUNCH/DINNER",
+    "prep": "15 minutes (excluding soaking time)",
+    "cook": "60 minutes (including soaking and cooking the beans)",
+    "codes": [
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "32a",
+      "32b",
+      "32c",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Chana/Rajma/Chole curry with choice of carbs",
+      "rajma/chole chawal",
+      "rajma/chole chawal",
+      "rajma/chole chawal",
+      "Chana/Rajma/Chole curry with choice of carbs",
+      "rajma/chole chawal",
+      "rajma/chole chawal",
+      "rajma/chole chawal",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "kadhi chawal",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "15 minutes",
+    "cook": "45 minutes",
+    "codes": [
+      "31a",
+      "32a",
+      "32a"
+    ],
+    "options": [
+      "kadhi chawal",
+      "kadhi chawal",
+      ""
+    ]
+  },
+  {
+    "name": "matar paneer",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "PANEER_DAIRY",
+    "time": "LUNCH/DINNER",
+    "prep": "15 minutes",
+    "cook": "20 minutes",
+    "codes": [
+      "31a",
+      "31c",
+      "32a",
+      "32c",
+      "32a",
+      "32c"
+    ],
+    "options": [
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "shahi paneer",
+    "cuisine": "Mughali/kebab/tandoor",
+    "preference": "vegetarian",
+    "protein": "PANEER_DAIRY",
+    "time": "LUNCH/DINNER",
+    "prep": "15 minutes",
+    "cook": "25 minutes",
+    "codes": [
+      "31a",
+      "31c",
+      "32a",
+      "32c",
+      "32a",
+      "32c"
+    ],
+    "options": [
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "paneer tikka masala",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "PANEER_DAIRY",
+    "time": "LUNCH/DINNER",
+    "prep": "30 minutes (plus marination time)",
+    "cook": "30 minutes",
+    "codes": [
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "32a",
+      "32a",
+      "32b",
+      "32c",
+      "32a",
+      "32b",
+      "32c"
+    ],
+    "options": [
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Grilled tofu / paneer with choice of carbs",
+      "Grilled meat (chicken/mutton/fish) with choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Grilled tofu / paneer with choice of carbs",
+      "Grilled meat (chicken/mutton/fish) with choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "paneer butter masala",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "PANEER_DAIRY",
+    "time": "LUNCH/DINNER",
+    "prep": "15 minutes",
+    "cook": "20 minutes",
+    "codes": [
+      "31a",
+      "31c",
+      "32a",
+      "32c",
+      "32a",
+      "32c"
+    ],
+    "options": [
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "chana masala",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegan",
+    "protein": "LEGUMES",
+    "time": "LUNCH/DINNER",
+    "prep": "10 minutes (excluding soaking time)",
+    "cook": "45-60 minutes (including cooking chickpeas)",
+    "codes": [
+      "31a",
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Chana/Rajma/Chole curry with choice of carbs",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Chana/Rajma/Chole curry with choice of carbs",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "kala chana curry",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegan",
+    "protein": "LEGUMES",
+    "time": "LUNCH/DINNER",
+    "prep": "15 minutes (plus soaking time for kala chana)",
+    "cook": "30-40 minutes",
+    "codes": [
+      "31a",
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Chana/Rajma/Chole curry with choice of carbs",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Chana/Rajma/Chole curry with choice of carbs",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "malai kofta",
+    "cuisine": "Mughali/kebab/tandoor",
+    "preference": "vegetarian",
+    "protein": "PANEER_DAIRY",
+    "time": "LUNCH/DINNER",
+    "prep": "20 minutes",
+    "cook": "30 minutes",
+    "codes": [
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "lauki kofta",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "chilli chicken",
+    "cuisine": "Indo-Chinese",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/DINNER/SNACK",
+    "prep": "30 minutes (marination time included)",
+    "cook": "15-20 minutes",
+    "codes": [
+      "31b",
+      "32b",
+      "32b"
+    ],
+    "options": [
+      "chicken curry + choice of carbs",
+      "chicken curry + choice of carbs",
+      ""
+    ]
+  },
+  {
+    "name": "chilli chicken garlic noodles",
+    "cuisine": "Indo-Chinese",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/DINNER/SNACK",
+    "prep": "",
+    "cook": "",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "masoor dal",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "LEGUMES",
+    "time": "LUNCH/DINNER",
+    "prep": "10 minutes",
+    "cook": "30 minutes",
+    "codes": [
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "keema aloo",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "non_vegetarian",
+    "protein": "MUTTON",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "mutton keema",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "non_vegetarian",
+    "protein": "MUTTON",
+    "time": "LUNCH/DINNER",
+    "prep": "15 minutes",
+    "cook": "30 minutes",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "chicken keema",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/DINNER",
+    "prep": "15 minutes",
+    "cook": "30 minutes",
+    "codes": [
+      "31b",
+      "32b",
+      "32b"
+    ],
+    "options": [
+      "chicken curry + choice of carbs",
+      "chicken curry + choice of carbs",
+      ""
+    ]
+  },
+  {
+    "name": "soyabeen aloo",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "TOFU_SOY",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31c",
+      "31d",
+      "32a",
+      "32c",
+      "32d",
+      "32a",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "tofu/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "tofu/Soya chunks gravy item + choice of carbs",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "soyabeen curry",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "TOFU_SOY",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31c",
+      "31d",
+      "32a",
+      "32c",
+      "32d",
+      "32a",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "tofu/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "tofu/Soya chunks gravy item + choice of carbs",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "kaddu ki sabzi",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "methi aloo",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "10 minutes",
+    "cook": "25 minutes",
+    "codes": [
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "set dosa",
+    "cuisine": "South Indian",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "BREAKFAST/SNACK",
+    "prep": "8-12 hours (including soaking and fermentation)",
+    "cook": "15-20 minutes (for cooking dosas)",
+    "codes": [
+      "30a",
+      "30b",
+      "30c",
+      "30d"
+    ],
+    "options": [
+      "dosa",
+      "dosa",
+      "dosa",
+      "idli/dosa"
+    ]
+  },
+  {
+    "name": "uttapam",
+    "cuisine": "South Indian",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "BREAKFAST/SNACK",
+    "prep": "10 minutes (excluding soaking and fermenting time)",
+    "cook": "20 minutes (for cooking multiple uttapams)",
+    "codes": [
+      "30a",
+      "30b",
+      "30c",
+      "30d"
+    ],
+    "options": [
+      "dosa",
+      "dosa",
+      "dosa",
+      "idli/dosa"
+    ]
+  },
+  {
+    "name": "pesarattu",
+    "cuisine": "Andhra Hyderabade",
+    "preference": "vegan",
+    "protein": "LEGUMES",
+    "time": "BREAKFAST/SNACK",
+    "prep": "15 minutes (excluding soaking time)",
+    "cook": "20 minutes (for all the pesarattu)",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "rava dosa",
+    "cuisine": "South Indian",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "BREAKFAST/SNACK",
+    "prep": "20 minutes",
+    "cook": "30 minutes",
+    "codes": [
+      "30a",
+      "30b",
+      "30c",
+      "30d"
+    ],
+    "options": [
+      "dosa",
+      "dosa",
+      "dosa",
+      "idli/dosa"
+    ]
+  },
+  {
+    "name": "pongal",
+    "cuisine": "South Indian",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "BREAKFAST/LUNCH",
+    "prep": "10 minutes",
+    "cook": "30 minutes",
+    "codes": [
+      "30a",
+      "30b",
+      "30c"
+    ],
+    "options": [
+      "poha/upma/pongal",
+      "poha/upma/pongal",
+      "poha/upma/pongal"
+    ]
+  },
+  {
+    "name": "appam and vegetable stew",
+    "cuisine": "Kerala/Malabar",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "appam and mutton stew",
+    "cuisine": "Kerala/Malabar",
+    "preference": "non_vegetarian",
+    "protein": "MUTTON",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "30b"
+    ],
+    "options": [
+      "idiyappam with chicken/mutton stew"
+    ]
+  },
+  {
+    "name": "appam and chicken stew",
+    "cuisine": "Kerala/Malabar",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "30b",
+      "31b",
+      "32b",
+      "32b"
+    ],
+    "options": [
+      "idiyappam with chicken/mutton stew",
+      "chicken curry + choice of carbs",
+      "chicken curry + choice of carbs",
+      ""
+    ]
+  },
+  {
+    "name": "appam with egg curry",
+    "cuisine": "Kerala/Malabar",
+    "preference": "eggetarian",
+    "protein": "EGGS",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31c",
+      "31c",
+      "32c",
+      "32c",
+      "32c"
+    ],
+    "options": [
+      "Egg curry + choice of roti",
+      "Wet sabzi + roti/rice + egg side",
+      "Egg curry + choice of roti",
+      "Wet sabzi + roti/rice + egg side",
+      ""
+    ]
+  },
+  {
+    "name": "lemon rice",
+    "cuisine": "South Indian",
+    "preference": "vegan",
+    "protein": "NONE_LOW",
+    "time": "BREAKFAST/LUNCH/DINNER",
+    "prep": "20 minutes",
+    "cook": "15 minutes",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "paniyaram",
+    "cuisine": "South Indian",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "BREAKFAST/SNACK",
+    "prep": "",
+    "cook": "",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "sambhar rice",
+    "cuisine": "South Indian",
+    "preference": "vegetarian",
+    "protein": "LEGUMES",
+    "time": "LUNCH/DINNER",
+    "prep": "30 minutes",
+    "cook": "30 minutes",
+    "codes": [
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Sambhar + rice",
+      "Sambhar + rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "rasam rice",
+    "cuisine": "South Indian",
+    "preference": "vegetarian",
+    "protein": "LEGUMES",
+    "time": "LUNCH/DINNER",
+    "prep": "10 minutes",
+    "cook": "30 minutes",
+    "codes": [
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "curd rice with potato fry",
+    "cuisine": "South Indian",
+    "preference": "vegetarian",
+    "protein": "PANEER_DAIRY",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "bisibele bath",
+    "cuisine": "South Indian",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "30 minutes",
+    "cook": "30 minutes",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "ven pongal",
+    "cuisine": "South Indian",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "BREAKFAST/LUNCH",
+    "prep": "30 minutes",
+    "cook": "30 minutes",
+    "codes": [
+      "30a",
+      "30b",
+      "30c"
+    ],
+    "options": [
+      "poha/upma/pongal",
+      "poha/upma/pongal",
+      "poha/upma/pongal"
+    ]
+  },
+  {
+    "name": "khara bath",
+    "cuisine": "South Indian",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "10 minutes",
+    "cook": "20 minutes",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "kootu with rice",
+    "cuisine": "South Indian",
+    "preference": "vegetarian",
+    "protein": "LEGUMES",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "beetroot poriyal with rasam rice",
+    "cuisine": "South Indian",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "beans poriyal",
+    "cuisine": "South Indian",
+    "preference": "vegan",
+    "protein": "LEGUMES",
+    "time": "LUNCH/DINNER",
+    "prep": "10 minutes",
+    "cook": "15 minutes",
+    "codes": [
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "cabbage poriyal with rasam rice",
+    "cuisine": "South Indian",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "drumstick sambhar rice",
+    "cuisine": "South Indian",
+    "preference": "vegetarian",
+    "protein": "LEGUMES",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Sambhar + rice",
+      "Sambhar + rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "andra style chicken curry with rice",
+    "cuisine": "Andhra Hyderabade",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31b",
+      "32b",
+      "32b"
+    ],
+    "options": [
+      "chicken curry + choice of carbs",
+      "chicken curry + choice of carbs",
+      ""
+    ]
+  },
+  {
+    "name": "tomato pappu with rice",
+    "cuisine": "Andhra Hyderabade",
+    "preference": "vegetarian",
+    "protein": "LEGUMES",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "curd rice with pickle",
+    "cuisine": "South Indian",
+    "preference": "vegetarian",
+    "protein": "PANEER_DAIRY",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "vegetable stew with idiyappam",
+    "cuisine": "Kerala/Malabar",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "30b"
+    ],
+    "options": [
+      "idiyappam with chicken/mutton stew"
+    ]
+  },
+  {
+    "name": "mutton stew",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "non_vegetarian",
+    "protein": "MUTTON",
+    "time": "LUNCH/DINNER",
+    "prep": "15 minutes",
+    "cook": "120 minutes",
+    "codes": [
+      "30b"
+    ],
+    "options": [
+      "idiyappam with chicken/mutton stew"
+    ]
+  },
+  {
+    "name": "chicken stew",
+    "cuisine": "Kerala/Malabar",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/DINNER",
+    "prep": "15 minutes",
+    "cook": "45 minutes",
+    "codes": [
+      "30b",
+      "31b",
+      "32b",
+      "32b"
+    ],
+    "options": [
+      "idiyappam with chicken/mutton stew",
+      "chicken curry + choice of carbs",
+      "chicken curry + choice of carbs",
+      ""
+    ]
+  },
+  {
+    "name": "ragi dosa",
+    "cuisine": "Andhra Hyderabade",
+    "preference": "vegan",
+    "protein": "NONE_LOW",
+    "time": "BREAKFAST/LUNCH/DINNER",
+    "prep": "20 minutes",
+    "cook": "25 minutes",
+    "codes": [
+      "30a",
+      "30b",
+      "30c",
+      "30d"
+    ],
+    "options": [
+      "dosa",
+      "dosa",
+      "dosa",
+      "idli/dosa"
+    ]
+  },
+  {
+    "name": "neer dosa and chicken curry",
+    "cuisine": "Kerala/Malabar",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "BREAKFAST/SNACK",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "30a",
+      "30b",
+      "30c",
+      "30d",
+      "31b",
+      "32b",
+      "32b"
+    ],
+    "options": [
+      "dosa",
+      "dosa",
+      "dosa",
+      "idli/dosa",
+      "chicken curry + choice of carbs",
+      "chicken curry + choice of carbs",
+      ""
+    ]
+  },
+  {
+    "name": "onion uttapam",
+    "cuisine": "South Indian",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "BREAKFAST/SNACK",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "30a",
+      "30b",
+      "30c",
+      "30d"
+    ],
+    "options": [
+      "dosa",
+      "dosa",
+      "dosa",
+      "idli/dosa"
+    ]
+  },
+  {
+    "name": "masala oats",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "BREAKFAST",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "daliya",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "LEGUMES",
+    "time": "BREAKFAST",
+    "prep": "10 minutes",
+    "cook": "30 minutes",
+    "codes": [
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "chicken kothu",
+    "cuisine": "South Indian",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/DINNER",
+    "prep": "20 minutes",
+    "cook": "30 minutes",
+    "codes": [
+      "31b",
+      "32b",
+      "32b"
+    ],
+    "options": [
+      "chicken curry + choice of carbs",
+      "chicken curry + choice of carbs",
+      ""
+    ]
+  },
+  {
+    "name": "kadala curry",
+    "cuisine": "Kerala/Malabar",
+    "preference": "vegan",
+    "protein": "LEGUMES",
+    "time": "LUNCH/DINNER",
+    "prep": "15 minutes (excluding soaking time)",
+    "cook": "30 minutes",
+    "codes": [
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "kerala chicken curry",
+    "cuisine": "Kerala/Malabar",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31b",
+      "32b",
+      "32b"
+    ],
+    "options": [
+      "chicken curry + choice of carbs",
+      "chicken curry + choice of carbs",
+      ""
+    ]
+  },
+  {
+    "name": "besan chilla",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegan",
+    "protein": "LEGUMES",
+    "time": "BREAKFAST/SNACK",
+    "prep": "10 minutes",
+    "cook": "15-20 minutes",
+    "codes": [
+      "30a",
+      "30b",
+      "30c",
+      "30d"
+    ],
+    "options": [
+      "chilla",
+      "chilla",
+      "chilla",
+      "chilla"
+    ]
+  },
+  {
+    "name": "paneer chilla",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "PANEER_DAIRY",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "30a",
+      "30b",
+      "30c",
+      "30d"
+    ],
+    "options": [
+      "chilla",
+      "chilla",
+      "chilla",
+      "chilla"
+    ]
+  },
+  {
+    "name": "pindi chole",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegan",
+    "protein": "LEGUMES",
+    "time": "LUNCH/DINNER",
+    "prep": "15 minutes",
+    "cook": "40 minutes",
+    "codes": [
+      "31a",
+      "32a",
+      "32a"
+    ],
+    "options": [
+      "Chana/Rajma/Chole curry with choice of carbs",
+      "Chana/Rajma/Chole curry with choice of carbs",
+      ""
+    ]
+  },
+  {
+    "name": "chicken mughlai",
+    "cuisine": "Mughali/kebab/tandoor",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/DINNER",
+    "prep": "30 minutes (plus optional marination time)",
+    "cook": "1 hour",
+    "codes": [
+      "31b",
+      "32b",
+      "32b"
+    ],
+    "options": [
+      "chicken curry + choice of carbs",
+      "chicken curry + choice of carbs",
+      ""
+    ]
+  },
+  {
+    "name": "chicken lababdar",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31b",
+      "32b",
+      "32b"
+    ],
+    "options": [
+      "chicken curry + choice of carbs",
+      "chicken curry + choice of carbs",
+      ""
+    ]
+  },
+  {
+    "name": "paneer lababdar",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "PANEER_DAIRY",
+    "time": "LUNCH/DINNER",
+    "prep": "15 minutes",
+    "cook": "30 minutes",
+    "codes": [
+      "31a",
+      "31c",
+      "32a",
+      "32c",
+      "32a",
+      "32c"
+    ],
+    "options": [
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "kadhai paneer",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "PANEER_DAIRY",
+    "time": "LUNCH/DINNER",
+    "prep": "15 minutes",
+    "cook": "20 minutes",
+    "codes": [
+      "31a",
+      "31c",
+      "32a",
+      "32c",
+      "32a",
+      "32c"
+    ],
+    "options": [
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "kadhai chicken",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31b",
+      "32b",
+      "32b"
+    ],
+    "options": [
+      "chicken curry + choice of carbs",
+      "chicken curry + choice of carbs",
+      ""
+    ]
+  },
+  {
+    "name": "aloo methi",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegan",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "10 minutes",
+    "cook": "25 minutes",
+    "codes": [
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "aloo shimla mirch",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "khichdi",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "BREAKFAST/LUNCH/DINNER",
+    "prep": "30 minutes (including soaking time)",
+    "cook": "30 minutes",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "lauki ki sabzi",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "mushroom do pyaza",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "mushroom matar",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "pani poori",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "30a",
+      "30c"
+    ],
+    "options": [
+      "Aloo poori",
+      "Aloo poori"
+    ]
+  },
+  {
+    "name": "sattu shake",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "30a",
+      "30b",
+      "30c",
+      "30d"
+    ],
+    "options": [
+      "Protein shake",
+      "protein shake",
+      "Protein shake",
+      "Protein shake"
+    ]
+  },
+  {
+    "name": "beef fry",
+    "cuisine": "Kerala/Malabar",
+    "preference": "non_vegetarian",
+    "protein": "MUTTON",
+    "time": "LUNCH/DINNER",
+    "prep": "15 minutes",
+    "cook": "50 minutes",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "chicken varuval",
+    "cuisine": "South Indian",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/DINNER",
+    "prep": "30 minutes (plus marination time)",
+    "cook": "30 minutes",
+    "codes": [
+      "31b",
+      "32b",
+      "32b"
+    ],
+    "options": [
+      "stir fried meat + veggies",
+      "stir fried meat + veggies",
+      ""
+    ]
+  },
+  {
+    "name": "dahi vada",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "PANEER_DAIRY",
+    "time": "LUNCH/SNACK",
+    "prep": "15 minutes (excluding soaking time)",
+    "cook": "30 minutes",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "jeera aloo",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegan",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "10 minutes",
+    "cook": "25 minutes",
+    "codes": [
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "sabudana khicchdi",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegan",
+    "protein": "NONE_LOW",
+    "time": "BREAKFAST/SNACK",
+    "prep": "5 minutes (plus soaking time)",
+    "cook": "15 minutes",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "chicken vindaloo",
+    "cuisine": "Kerala/Malabar",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/DINNER",
+    "prep": "60 minutes (including marination time)",
+    "cook": "60 minutes",
+    "codes": [
+      "31a",
+      "31b",
+      "31b",
+      "31c",
+      "31d",
+      "32b",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "chicken curry + choice of carbs",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "chicken curry + choice of carbs",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "pork vindaloo",
+    "cuisine": "Kerala/Malabar",
+    "preference": "non_vegetarian",
+    "protein": "MUTTON",
+    "time": "LUNCH/DINNER",
+    "prep": "120 minutes (including marination time)",
+    "cook": "60 minutes (or 20 minutes if using a pressure cooker)",
+    "codes": [
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "methi malai matar",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "15 minutes",
+    "cook": "25 minutes",
+    "codes": [
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "methi malai paneer",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "PANEER_DAIRY",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31c",
+      "32a",
+      "32c",
+      "32a",
+      "32c"
+    ],
+    "options": [
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "chicken fried rice",
+    "cuisine": "Indo-Chinese",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/DINNER",
+    "prep": "20 minutes",
+    "cook": "15 minutes",
+    "codes": [
+      "31b",
+      "31d",
+      "32b",
+      "32d",
+      "32b",
+      "32d"
+    ],
+    "options": [
+      "egg/chicken fried rice",
+      "fried rice",
+      "egg/chicken fried rice",
+      "fried rice",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "egg fried rice",
+    "cuisine": "Indo-Chinese",
+    "preference": "eggetarian",
+    "protein": "EGGS",
+    "time": "LUNCH/DINNER",
+    "prep": "15 minutes",
+    "cook": "15 minutes",
+    "codes": [
+      "31b",
+      "31d",
+      "32b",
+      "32d",
+      "32b",
+      "32d"
+    ],
+    "options": [
+      "egg/chicken fried rice",
+      "fried rice",
+      "egg/chicken fried rice",
+      "fried rice",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "paneer fried rice",
+    "cuisine": "Indo-Chinese",
+    "preference": "vegetarian",
+    "protein": "PANEER_DAIRY",
+    "time": "LUNCH/DINNER",
+    "prep": "15 minutes",
+    "cook": "15 minutes",
+    "codes": [
+      "31d",
+      "32d",
+      "32d"
+    ],
+    "options": [
+      "fried rice",
+      "fried rice",
+      ""
+    ]
+  },
+  {
+    "name": "veg fried rice",
+    "cuisine": "Indo-Chinese",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "10 minutes",
+    "cook": "15 minutes",
+    "codes": [
+      "31d",
+      "32d",
+      "32d"
+    ],
+    "options": [
+      "fried rice",
+      "fried rice",
+      ""
+    ]
+  },
+  {
+    "name": "tinde ki sabzi",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "parwal ki sabzi",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "coconut rice",
+    "cuisine": "South Indian",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "15 minutes",
+    "cook": "20 minutes",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "mushroom biryani",
+    "cuisine": "Andhra Hyderabade",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "parwal aloo",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "moong dal tadka",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "LEGUMES",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "chicken sukka",
+    "cuisine": "Kerala/Malabar",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/DINNER",
+    "prep": "15 minutes",
+    "cook": "30 minutes",
+    "codes": [
+      "31b",
+      "32b",
+      "32b"
+    ],
+    "options": [
+      "stir fried meat + veggies",
+      "stir fried meat + veggies",
+      ""
+    ]
+  },
+  {
+    "name": "chicken kali mirch gravy",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31b",
+      "32b",
+      "32b"
+    ],
+    "options": [
+      "chicken curry + choice of carbs",
+      "chicken curry + choice of carbs",
+      ""
+    ]
+  },
+  {
+    "name": "chicken kali mirch dry",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31b",
+      "31b",
+      "32b",
+      "32b",
+      "32b"
+    ],
+    "options": [
+      "chicken curry + choice of carbs",
+      "stir fried meat + veggies",
+      "chicken curry + choice of carbs",
+      "stir fried meat + veggies",
+      ""
+    ]
+  },
+  {
+    "name": "chicken shawarma roll",
+    "cuisine": "Mughali/kebab/tandoor",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/SNACK",
+    "prep": "15 minutes (plus marination time)",
+    "cook": "15 minutes",
+    "codes": [
+      "31b",
+      "32b",
+      "32b"
+    ],
+    "options": [
+      "Grilled meat (chicken/mutton/fish) with choice of carbs",
+      "Grilled meat (chicken/mutton/fish) with choice of carbs",
+      ""
+    ]
+  },
+  {
+    "name": "achari chicken tikka",
+    "cuisine": "Mughali/kebab/tandoor",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31b",
+      "32b",
+      "32b"
+    ],
+    "options": [
+      "Grilled meat (chicken/mutton/fish) with choice of carbs",
+      "Grilled meat (chicken/mutton/fish) with choice of carbs",
+      ""
+    ]
+  },
+  {
+    "name": "pahadi chicken tikka",
+    "cuisine": "Mughali/kebab/tandoor",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31b",
+      "32b",
+      "32b"
+    ],
+    "options": [
+      "Grilled meat (chicken/mutton/fish) with choice of carbs",
+      "Grilled meat (chicken/mutton/fish) with choice of carbs",
+      ""
+    ]
+  },
+  {
+    "name": "fish curry",
+    "cuisine": "Kerala/Malabar",
+    "preference": "non_vegetarian",
+    "protein": "FISH_SEAFOOD",
+    "time": "LUNCH/DINNER",
+    "prep": "15 minutes",
+    "cook": "30 minutes",
+    "codes": [
+      "31b",
+      "32b",
+      "32b"
+    ],
+    "options": [
+      "fish curry + choice of carbs",
+      "fish curry + choice of carbs",
+      ""
+    ]
+  },
+  {
+    "name": "fish fry",
+    "cuisine": "Kerala/Malabar",
+    "preference": "non_vegetarian",
+    "protein": "FISH_SEAFOOD",
+    "time": "LUNCH/DINNER",
+    "prep": "20 minutes",
+    "cook": "15 minutes",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "amritsari fish tikka",
+    "cuisine": "Mughali/kebab/tandoor",
+    "preference": "non_vegetarian",
+    "protein": "FISH_SEAFOOD",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31b",
+      "32b",
+      "32b"
+    ],
+    "options": [
+      "Grilled meat (chicken/mutton/fish) with choice of carbs",
+      "Grilled meat (chicken/mutton/fish) with choice of carbs",
+      ""
+    ]
+  },
+  {
+    "name": "prawn curry",
+    "cuisine": "Kerala/Malabar",
+    "preference": "non_vegetarian",
+    "protein": "FISH_SEAFOOD",
+    "time": "LUNCH/DINNER",
+    "prep": "15 minutes",
+    "cook": "30 minutes",
+    "codes": [
+      "31b",
+      "32b",
+      "32b"
+    ],
+    "options": [
+      "fish curry + choice of carbs",
+      "fish curry + choice of carbs",
+      ""
+    ]
+  },
+  {
+    "name": "prawn masala",
+    "cuisine": "Kerala/Malabar",
+    "preference": "non_vegetarian",
+    "protein": "FISH_SEAFOOD",
+    "time": "LUNCH/DINNER",
+    "prep": "15 minutes",
+    "cook": "25 minutes",
+    "codes": [
+      "31b",
+      "32b",
+      "32b"
+    ],
+    "options": [
+      "fish curry + choice of carbs",
+      "fish curry + choice of carbs",
+      ""
+    ]
+  },
+  {
+    "name": "prawn biryani",
+    "cuisine": "Kerala/Malabar",
+    "preference": "non_vegetarian",
+    "protein": "FISH_SEAFOOD",
+    "time": "LUNCH/DINNER",
+    "prep": "30 minutes",
+    "cook": "45 minutes",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "veg kofta",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "palak corn",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "palak mushroom",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "palak chicken",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31b",
+      "32b",
+      "32b"
+    ],
+    "options": [
+      "chicken curry + choice of carbs",
+      "chicken curry + choice of carbs",
+      ""
+    ]
+  },
+  {
+    "name": "paneer jalfrezi",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "PANEER_DAIRY",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31c",
+      "32a",
+      "32c",
+      "32a",
+      "32c"
+    ],
+    "options": [
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "corn capsicum masala",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "baigan masala",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "methi aloo matar",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "chicken pepper fry",
+    "cuisine": "South Indian",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/DINNER",
+    "prep": "15 minutes",
+    "cook": "30 minutes",
+    "codes": [
+      "31b",
+      "32b",
+      "32b"
+    ],
+    "options": [
+      "stir fried meat + veggies",
+      "stir fried meat + veggies",
+      ""
+    ]
+  },
+  {
+    "name": "chicken ghee roast",
+    "cuisine": "Kerala/Malabar",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/DINNER",
+    "prep": "30 minutes (plus marination time)",
+    "cook": "25 minutes",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "mutton pepper fry",
+    "cuisine": "South Indian",
+    "preference": "non_vegetarian",
+    "protein": "MUTTON",
+    "time": "LUNCH/DINNER",
+    "prep": "15 minutes",
+    "cook": "30 minutes",
+    "codes": [
+      "31b",
+      "32b",
+      "32b"
+    ],
+    "options": [
+      "stir fried meat + veggies",
+      "stir fried meat + veggies",
+      ""
+    ]
+  },
+  {
+    "name": "mutton ghee roast",
+    "cuisine": "Kerala/Malabar",
+    "preference": "non_vegetarian",
+    "protein": "MUTTON",
+    "time": "LUNCH/DINNER",
+    "prep": "30 minutes (plus marination time)",
+    "cook": "50 minutes",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "home style chicken curry",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/DINNER",
+    "prep": "15 minutes",
+    "cook": "40 minutes",
+    "codes": [
+      "31b",
+      "32b",
+      "32b"
+    ],
+    "options": [
+      "chicken curry + choice of carbs",
+      "chicken curry + choice of carbs",
+      ""
+    ]
+  },
+  {
+    "name": "peas pulao",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "30 minutes",
+    "cook": "35 minutes",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "mushroom pulao",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "oats chilla",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "BREAKFAST",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "30a",
+      "30b",
+      "30c",
+      "30d"
+    ],
+    "options": [
+      "chilla",
+      "chilla",
+      "chilla",
+      "chilla"
+    ]
+  },
+  {
+    "name": "chicken mozarella sandwich",
+    "cuisine": "Italian",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "BREAKFAST/SNACK",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "30a",
+      "30c"
+    ],
+    "options": [
+      "toast or sandwich",
+      "toast or sandwich"
+    ]
+  },
+  {
+    "name": "avocado toast",
+    "cuisine": "Italian",
+    "preference": "vegan",
+    "protein": "NONE_LOW",
+    "time": "BREAKFAST/SNACK",
+    "prep": "10 minutes",
+    "cook": "5 minutes",
+    "codes": [
+      "30a",
+      "30c",
+      "30d"
+    ],
+    "options": [
+      "toast or sandwich",
+      "toast or sandwich",
+      "avocado toast"
+    ]
+  },
+  {
+    "name": "mutton seekh kebab",
+    "cuisine": "Mughali/kebab/tandoor",
+    "preference": "non_vegetarian",
+    "protein": "MUTTON",
+    "time": "LUNCH/DINNER",
+    "prep": "60 minutes (including marination)",
+    "cook": "15 minutes",
+    "codes": [
+      "31b",
+      "32b",
+      "32b"
+    ],
+    "options": [
+      "Grilled meat (chicken/mutton/fish) with choice of carbs",
+      "Grilled meat (chicken/mutton/fish) with choice of carbs",
+      ""
+    ]
+  },
+  {
+    "name": "chicken seekh kebab",
+    "cuisine": "Mughali/kebab/tandoor",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/DINNER/SNACK",
+    "prep": "30 minutes",
+    "cook": "15 minutes",
+    "codes": [
+      "31b",
+      "32b",
+      "32b"
+    ],
+    "options": [
+      "Grilled meat (chicken/mutton/fish) with choice of carbs",
+      "Grilled meat (chicken/mutton/fish) with choice of carbs",
+      ""
+    ]
+  },
+  {
+    "name": "rawa fish fry",
+    "cuisine": "Kerala/Malabar",
+    "preference": "non_vegetarian",
+    "protein": "FISH_SEAFOOD",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "pomfet fry",
+    "cuisine": "Kerala/Malabar",
+    "preference": "non_vegetarian",
+    "protein": "FISH_SEAFOOD",
+    "time": "LUNCH/DINNER",
+    "prep": "20 minutes",
+    "cook": "15 minutes",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "paneer kofta curry",
+    "cuisine": "Mughali/kebab/tandoor",
+    "preference": "vegetarian",
+    "protein": "PANEER_DAIRY",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31c",
+      "32a",
+      "32c",
+      "32a",
+      "32c"
+    ],
+    "options": [
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "paneer pakora",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "PANEER_DAIRY",
+    "time": "SNACK",
+    "prep": "15 minutes",
+    "cook": "15 minutes",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "mixed pakora",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "paneer pasanda",
+    "cuisine": "Mughali/kebab/tandoor",
+    "preference": "vegetarian",
+    "protein": "PANEER_DAIRY",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31c",
+      "32a",
+      "32c",
+      "32a",
+      "32c"
+    ],
+    "options": [
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "paddu",
+    "cuisine": "South Indian",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "BREAKFAST/SNACK",
+    "prep": "",
+    "cook": "",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "chicken soup",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/DINNER",
+    "prep": "15 minutes",
+    "cook": "45 minutes",
+    "codes": [
+      "31b",
+      "32b",
+      "32b"
+    ],
+    "options": [
+      "chicken curry + choice of carbs",
+      "chicken curry + choice of carbs",
+      ""
+    ]
+  },
+  {
+    "name": "mutton soup",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "non_vegetarian",
+    "protein": "MUTTON",
+    "time": "LUNCH/DINNER",
+    "prep": "15 minutes",
+    "cook": "2 hours",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "masala dosa",
+    "cuisine": "South Indian",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "BREAKFAST/LUNCH/SNACK",
+    "prep": "10 minutes (excluding soaking and fermentation time)",
+    "cook": "30 minutes (for cooking dosas)",
+    "codes": [
+      "30a",
+      "30b",
+      "30c",
+      "30d"
+    ],
+    "options": [
+      "dosa",
+      "dosa",
+      "dosa",
+      "idli/dosa"
+    ]
+  },
+  {
+    "name": "vada sambar",
+    "cuisine": "South Indian",
+    "preference": "vegetarian",
+    "protein": "LEGUMES",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "carrot poriyal",
+    "cuisine": "South Indian",
+    "preference": "vegan",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "10 minutes",
+    "cook": "15 minutes",
+    "codes": [
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "chana palak dal",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "LEGUMES",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Chana/Rajma/Chole curry with choice of carbs",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Chana/Rajma/Chole curry with choice of carbs",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "chilli paneer",
+    "cuisine": "Indo-Chinese",
+    "preference": "vegetarian",
+    "protein": "PANEER_DAIRY",
+    "time": "LUNCH/DINNER/SNACK",
+    "prep": "15 minutes",
+    "cook": "15 minutes",
+    "codes": [
+      "31a",
+      "31c",
+      "32a",
+      "32c",
+      "32a",
+      "32c"
+    ],
+    "options": [
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "veg hakka noodles",
+    "cuisine": "Indo-Chinese",
+    "preference": "vegan",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER/SNACK",
+    "prep": "15 minutes",
+    "cook": "15 minutes",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "chicken hakka noodles",
+    "cuisine": "Indo-Chinese",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/DINNER/SNACK",
+    "prep": "15 minutes",
+    "cook": "15 minutes",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "pork pepperoni pizza",
+    "cuisine": "Italian",
+    "preference": "non_vegetarian",
+    "protein": "MUTTON",
+    "time": "LUNCH/DINNER/SNACK",
+    "prep": "",
+    "cook": "",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "chicken pepperoni pizza",
+    "cuisine": "Italian",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/DINNER/SNACK",
+    "prep": "30 minutes (including dough rising time)",
+    "cook": "15 minutes",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "spaghetti bologonese",
+    "cuisine": "Italian",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "32a",
+      "32b",
+      "32c",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "pasta",
+      "Meat based pasta",
+      "pasta",
+      "pasta",
+      "pasta",
+      "Meat based pasta",
+      "pasta",
+      "pasta",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "thin crust pizza non veg",
+    "cuisine": "Italian",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/DINNER/SNACK",
+    "prep": "",
+    "cook": "",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "thin crust pizza veg",
+    "cuisine": "Italian",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER/SNACK",
+    "prep": "45 minutes (including rising time)",
+    "cook": "12 minutes",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "veg cutlet",
+    "cuisine": "Italian",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "20 minutes",
+    "cook": "15 minutes",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "chicken cutlet",
+    "cuisine": "Italian",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "SNACK",
+    "prep": "20 minutes",
+    "cook": "15 minutes",
+    "codes": [
+      "31b",
+      "32b",
+      "32b"
+    ],
+    "options": [
+      "chicken curry + choice of carbs",
+      "chicken curry + choice of carbs",
+      ""
+    ]
+  },
+  {
+    "name": "sprouts",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "LEGUMES",
+    "time": "BREAKFAST/SNACK",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "30a",
+      "30c",
+      "30d"
+    ],
+    "options": [
+      "sprouts chaat",
+      "sprouts chaat",
+      "sprouts chaat"
+    ]
+  },
+  {
+    "name": "hyderabadi mutton biryani",
+    "cuisine": "Andhra Hyderabade",
+    "preference": "non_vegetarian",
+    "protein": "MUTTON",
+    "time": "LUNCH/DINNER",
+    "prep": "1 hour (plus marination time)",
+    "cook": "1 hour (including dum cooking)",
+    "codes": [
+      "32b"
+    ],
+    "options": [
+      "chicken/mutton biryani"
+    ]
+  },
+  {
+    "name": "hyderabadi chicken biryani",
+    "cuisine": "Andhra Hyderabade",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/DINNER",
+    "prep": "30 minutes (plus marination time)",
+    "cook": "60 minutes",
+    "codes": [
+      "32b"
+    ],
+    "options": [
+      "chicken/mutton biryani"
+    ]
+  },
+  {
+    "name": "haleem",
+    "cuisine": "Andhra Hyderabade",
+    "preference": "non_vegetarian",
+    "protein": "MUTTON",
+    "time": "LUNCH/DINNER",
+    "prep": "30 minutes (includes soaking time)",
+    "cook": "120 minutes (2 hours)",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "potato chicken curry",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31b",
+      "32b",
+      "32b"
+    ],
+    "options": [
+      "chicken curry + choice of carbs",
+      "chicken curry + choice of carbs",
+      ""
+    ]
+  },
+  {
+    "name": "katsu curry",
+    "cuisine": "Indo-Chinese",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "chicken malai tikka",
+    "cuisine": "Mughali/kebab/tandoor",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/DINNER",
+    "prep": "15 minutes (plus marination time)",
+    "cook": "20 minutes",
+    "codes": [
+      "31b",
+      "32b",
+      "32b"
+    ],
+    "options": [
+      "Grilled meat (chicken/mutton/fish) with choice of carbs",
+      "Grilled meat (chicken/mutton/fish) with choice of carbs",
+      ""
+    ]
+  },
+  {
+    "name": "soya chaap",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "TOFU_SOY",
+    "time": "LUNCH/DINNER",
+    "prep": "15 minutes",
+    "cook": "25 minutes",
+    "codes": [
+      "31a",
+      "31c",
+      "31d",
+      "32a",
+      "32c",
+      "32d",
+      "32a",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "tofu/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "tofu/Soya chunks gravy item + choice of carbs",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "lobia masala",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "LEGUMES",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "beas aloo",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "salami sandwich",
+    "cuisine": "Italian",
+    "preference": "non_vegetarian",
+    "protein": "MUTTON",
+    "time": "BREAKFAST/SNACK",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "30a",
+      "30c"
+    ],
+    "options": [
+      "toast or sandwich",
+      "toast or sandwich"
+    ]
+  },
+  {
+    "name": "white sauce pasta",
+    "cuisine": "Italian",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31c",
+      "31d",
+      "32a",
+      "32c",
+      "32d",
+      "32a",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "pasta",
+      "pasta",
+      "pasta",
+      "pasta",
+      "pasta",
+      "pasta",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "red sauce pasta",
+    "cuisine": "Italian",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31c",
+      "31d",
+      "32a",
+      "32c",
+      "32d",
+      "32a",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "pasta",
+      "pasta",
+      "pasta",
+      "pasta",
+      "pasta",
+      "pasta",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "pink sauce pasta",
+    "cuisine": "Italian",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31c",
+      "31d",
+      "32a",
+      "32c",
+      "32d",
+      "32a",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "pasta",
+      "pasta",
+      "pasta",
+      "pasta",
+      "pasta",
+      "pasta",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "pink sauce pasta",
+    "cuisine": "Italian",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31c",
+      "31d",
+      "32a",
+      "32c",
+      "32d",
+      "32a",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "pasta",
+      "pasta",
+      "pasta",
+      "pasta",
+      "pasta",
+      "pasta",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "gobhi manchurian gravy",
+    "cuisine": "Indo-Chinese",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "chicken machurian gravy",
+    "cuisine": "Indo-Chinese",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31b",
+      "32b",
+      "32b"
+    ],
+    "options": [
+      "chicken curry + choice of carbs",
+      "chicken curry + choice of carbs",
+      ""
+    ]
+  },
+  {
+    "name": "paneer manchurian gravy",
+    "cuisine": "Indo-Chinese",
+    "preference": "vegetarian",
+    "protein": "PANEER_DAIRY",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31c",
+      "32a",
+      "32c",
+      "32a",
+      "32c"
+    ],
+    "options": [
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "paneer manchurian dry",
+    "cuisine": "Indo-Chinese",
+    "preference": "vegetarian",
+    "protein": "PANEER_DAIRY",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31c",
+      "32a",
+      "32c",
+      "32a",
+      "32c"
+    ],
+    "options": [
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "chicken lollipop",
+    "cuisine": "Indo-Chinese",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "SNACK",
+    "prep": "60 minutes (plus marination time)",
+    "cook": "20 minutes",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "garlic bread",
+    "cuisine": "Italian",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER/SNACK",
+    "prep": "10 minutes",
+    "cook": "12 minutes",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "medu vada",
+    "cuisine": "South Indian",
+    "preference": "vegetarian",
+    "protein": "LEGUMES",
+    "time": "BREAKFAST/SNACK",
+    "prep": "10 minutes (excluding soaking time)",
+    "cook": "20-25 minutes",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "lauki chana dal",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "LEGUMES",
+    "time": "LUNCH/DINNER",
+    "prep": "30 minutes",
+    "cook": "15-20 minutes (including pressure cooking)",
+    "codes": [
+      "31a",
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Chana/Rajma/Chole curry with choice of carbs",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Chana/Rajma/Chole curry with choice of carbs",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "black pepper chicken gravy",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31b",
+      "32b",
+      "32b"
+    ],
+    "options": [
+      "chicken curry + choice of carbs",
+      "chicken curry + choice of carbs",
+      ""
+    ]
+  },
+  {
+    "name": "mutton curry",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "non_vegetarian",
+    "protein": "MUTTON",
+    "time": "LUNCH/DINNER",
+    "prep": "15 minutes",
+    "cook": "90-120 minutes",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "chicken burrito bowl",
+    "cuisine": "Tex-Mex (burrito bowls, tacos)",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31d",
+      "32a",
+      "32d",
+      "32a",
+      "32d"
+    ],
+    "options": [
+      "Boiled rajma/chole mexican bowl",
+      "Boiled rajma/chole mexican bowl",
+      "Boiled rajma/chole mexican bowl",
+      "Boiled rajma/chole mexican bowl",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "veg burrito bowl",
+    "cuisine": "Tex-Mex (burrito bowls, tacos)",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31d",
+      "32a",
+      "32d",
+      "32a",
+      "32d"
+    ],
+    "options": [
+      "Boiled rajma/chole mexican bowl",
+      "Boiled rajma/chole mexican bowl",
+      "Boiled rajma/chole mexican bowl",
+      "Boiled rajma/chole mexican bowl",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "chicken quesadilla",
+    "cuisine": "Tex-Mex (burrito bowls, tacos)",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/DINNER/SNACK",
+    "prep": "15 minutes",
+    "cook": "10 minutes",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "veg quesadilla",
+    "cuisine": "Tex-Mex (burrito bowls, tacos)",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER/SNACK",
+    "prep": "10 minutes",
+    "cook": "15 minutes",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "chicken wrap",
+    "cuisine": "Tex-Mex (burrito bowls, tacos)",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/SNACK",
+    "prep": "30 minutes (plus marinating time)",
+    "cook": "15 minutes",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "paneer wrap",
+    "cuisine": "Tex-Mex (burrito bowls, tacos)",
+    "preference": "vegetarian",
+    "protein": "PANEER_DAIRY",
+    "time": "LUNCH/SNACK",
+    "prep": "",
+    "cook": "",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "vegetable wrap",
+    "cuisine": "Tex-Mex (burrito bowls, tacos)",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/SNACK",
+    "prep": "15 minutes",
+    "cook": "10 minutes",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "mutton seekh kebab wrap",
+    "cuisine": "Mughali/kebab/tandoor",
+    "preference": "non_vegetarian",
+    "protein": "MUTTON",
+    "time": "LUNCH/SNACK",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31b",
+      "32b",
+      "32b"
+    ],
+    "options": [
+      "Grilled meat (chicken/mutton/fish) with choice of carbs",
+      "Grilled meat (chicken/mutton/fish) with choice of carbs",
+      ""
+    ]
+  },
+  {
+    "name": "chicken seekh kebab wrap",
+    "cuisine": "Mughali/kebab/tandoor",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/SNACK",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31b",
+      "32b",
+      "32b"
+    ],
+    "options": [
+      "Grilled meat (chicken/mutton/fish) with choice of carbs",
+      "Grilled meat (chicken/mutton/fish) with choice of carbs",
+      ""
+    ]
+  },
+  {
+    "name": "paneer korma",
+    "cuisine": "Mughali/kebab/tandoor",
+    "preference": "vegetarian",
+    "protein": "PANEER_DAIRY",
+    "time": "LUNCH/DINNER",
+    "prep": "15 minutes",
+    "cook": "30 minutes",
+    "codes": [
+      "31a",
+      "31c",
+      "32a",
+      "32c",
+      "32a",
+      "32c"
+    ],
+    "options": [
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "chicken korma",
+    "cuisine": "Mughali/kebab/tandoor",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/DINNER",
+    "prep": "60 minutes (including marination)",
+    "cook": "60 minutes",
+    "codes": [
+      "31b",
+      "32b",
+      "32b"
+    ],
+    "options": [
+      "chicken curry + choice of carbs",
+      "chicken curry + choice of carbs",
+      ""
+    ]
+  },
+  {
+    "name": "thatte idli",
+    "cuisine": "South Indian",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "BREAKFAST/SNACK",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "30a",
+      "30b",
+      "30c",
+      "30d"
+    ],
+    "options": [
+      "idli",
+      "idli",
+      "idli",
+      "idli/dosa"
+    ]
+  },
+  {
+    "name": "mini idli sambhar",
+    "cuisine": "South Indian",
+    "preference": "vegetarian",
+    "protein": "LEGUMES",
+    "time": "BREAKFAST/SNACK",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "30d",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "idli/dosa",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "plain dosa",
+    "cuisine": "South Indian",
+    "preference": "vegan",
+    "protein": "NONE_LOW",
+    "time": "BREAKFAST/SNACK",
+    "prep": "15 minutes (excluding soaking and fermentation time)",
+    "cook": "30 minutes (for cooking dosas)",
+    "codes": [
+      "30a",
+      "30b",
+      "30c",
+      "30d"
+    ],
+    "options": [
+      "dosa",
+      "dosa",
+      "dosa",
+      "idli/dosa"
+    ]
+  },
+  {
+    "name": "mysore masala dosa",
+    "cuisine": "South Indian",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "BREAKFAST/LUNCH/SNACK",
+    "prep": "30 minutes (excluding soaking and fermentation time)",
+    "cook": "20-25 minutes per dosa",
+    "codes": [
+      "30a",
+      "30b",
+      "30c",
+      "30d"
+    ],
+    "options": [
+      "dosa",
+      "dosa",
+      "dosa",
+      "idli/dosa"
+    ]
+  },
+  {
+    "name": "ghee podi dosa",
+    "cuisine": "South Indian",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "BREAKFAST/SNACK",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "30a",
+      "30b",
+      "30c",
+      "30d"
+    ],
+    "options": [
+      "dosa",
+      "dosa",
+      "dosa",
+      "idli/dosa"
+    ]
+  },
+  {
+    "name": "cheese omlette",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "EGGS",
+    "time": "BREAKFAST/SNACK",
+    "prep": "",
+    "cook": "",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "scrambled eggs",
+    "cuisine": "Italian",
+    "preference": "eggetarian",
+    "protein": "EGGS",
+    "time": "BREAKFAST/LUNCH/DINNER",
+    "prep": "5 minutes",
+    "cook": "5 minutes",
+    "codes": [
+      "30b"
+    ],
+    "options": [
+      "scrambled eggs/ anda bhurjee"
+    ]
+  },
+  {
+    "name": "egg burjee toast",
+    "cuisine": "Italian",
+    "preference": "eggetarian",
+    "protein": "EGGS",
+    "time": "BREAKFAST/SNACK",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "30a",
+      "30c"
+    ],
+    "options": [
+      "toast or sandwich",
+      "toast or sandwich"
+    ]
+  },
+  {
+    "name": "egg mayo sandwich",
+    "cuisine": "Italian",
+    "preference": "vegetarian",
+    "protein": "EGGS",
+    "time": "BREAKFAST/SNACK",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "30a",
+      "30c"
+    ],
+    "options": [
+      "toast or sandwich",
+      "toast or sandwich"
+    ]
+  },
+  {
+    "name": "bombay sandwich",
+    "cuisine": "Italian",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "BREAKFAST/SNACK",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "30a",
+      "30c"
+    ],
+    "options": [
+      "toast or sandwich",
+      "toast or sandwich"
+    ]
+  },
+  {
+    "name": "paneer sandwich",
+    "cuisine": "Italian",
+    "preference": "vegetarian",
+    "protein": "PANEER_DAIRY",
+    "time": "BREAKFAST/SNACK",
+    "prep": "15 minutes",
+    "cook": "6 minutes",
+    "codes": [
+      "30a",
+      "30c"
+    ],
+    "options": [
+      "toast or sandwich",
+      "toast or sandwich"
+    ]
+  },
+  {
+    "name": "masala vegetable sandwich",
+    "cuisine": "Italian",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "BREAKFAST/SNACK",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "30a",
+      "30c"
+    ],
+    "options": [
+      "toast or sandwich",
+      "toast or sandwich"
+    ]
+  },
+  {
+    "name": "corn cheese sandwich",
+    "cuisine": "Italian",
+    "preference": "vegetarian",
+    "protein": "PANEER_DAIRY",
+    "time": "BREAKFAST/SNACK",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "30a",
+      "30c"
+    ],
+    "options": [
+      "toast or sandwich",
+      "toast or sandwich"
+    ]
+  },
+  {
+    "name": "tandoori chicken sandwich",
+    "cuisine": "Italian",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "BREAKFAST/SNACK",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "30a",
+      "30c",
+      "31b",
+      "32b",
+      "32b"
+    ],
+    "options": [
+      "toast or sandwich",
+      "toast or sandwich",
+      "Grilled meat (chicken/mutton/fish) with choice of carbs",
+      "Grilled meat (chicken/mutton/fish) with choice of carbs",
+      ""
+    ]
+  },
+  {
+    "name": "paneer toastie",
+    "cuisine": "Italian",
+    "preference": "vegetarian",
+    "protein": "PANEER_DAIRY",
+    "time": "BREAKFAST/SNACK",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "30a",
+      "30c"
+    ],
+    "options": [
+      "toast or sandwich",
+      "toast or sandwich"
+    ]
+  },
+  {
+    "name": "cheese chilli toast",
+    "cuisine": "Italian",
+    "preference": "vegetarian",
+    "protein": "PANEER_DAIRY",
+    "time": "BREAKFAST/SNACK",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "30a",
+      "30c"
+    ],
+    "options": [
+      "toast or sandwich",
+      "toast or sandwich"
+    ]
+  },
+  {
+    "name": "aloo sandwich",
+    "cuisine": "Italian",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "BREAKFAST/SNACK",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "30a",
+      "30c"
+    ],
+    "options": [
+      "toast or sandwich",
+      "toast or sandwich"
+    ]
+  },
+  {
+    "name": "dal kachori",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "LEGUMES",
+    "time": "BREAKFAST/SNACK",
+    "prep": "30 minutes (for the dough and filling prep)",
+    "cook": "20 minutes (for frying the kachoris)",
+    "codes": [
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "banana peanut butter toast",
+    "cuisine": "Italian",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "BREAKFAST/SNACK",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "30a",
+      "30c"
+    ],
+    "options": [
+      "toast or sandwich",
+      "toast or sandwich"
+    ]
+  },
+  {
+    "name": "aloo palak",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "mushroom pepper masala",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "baigan aloo",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "palak kofta",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "palak chole",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "LEGUMES",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31a",
+      "31a",
+      "31b",
+      "31c",
+      "31d",
+      "31d",
+      "32a",
+      "32a",
+      "32d",
+      "32a",
+      "32b",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Dal, Sabzi + rice/roti",
+      "Chana/Rajma/Chole curry with choice of carbs",
+      "Wet sabzi + roti/rice",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Dal, Sabzi + rice/roti",
+      "Wet sabzi + roti/rice",
+      "Chana/Rajma/Chole curry with choice of carbs",
+      "Wet sabzi + roti/rice",
+      "Wet sabzi + roti/rice",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "chicken drumstick curry",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31b",
+      "32b",
+      "32b"
+    ],
+    "options": [
+      "chicken curry + choice of carbs",
+      "chicken curry + choice of carbs",
+      ""
+    ]
+  },
+  {
+    "name": "prawn ghee roast",
+    "cuisine": "Kerala/Malabar",
+    "preference": "non_vegetarian",
+    "protein": "FISH_SEAFOOD",
+    "time": "LUNCH/DINNER",
+    "prep": "15 minutes",
+    "cook": "20 minutes",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "garlic butter prawns",
+    "cuisine": "Kerala/Malabar",
+    "preference": "non_vegetarian",
+    "protein": "FISH_SEAFOOD",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31b",
+      "32b",
+      "32b"
+    ],
+    "options": [
+      "fish curry + choice of carbs",
+      "fish curry + choice of carbs",
+      ""
+    ]
+  },
+  {
+    "name": "puliyogare",
+    "cuisine": "South Indian",
+    "preference": "vegan",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "30 minutes",
+    "cook": "20 minutes",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "tawa pulao",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "schezwan rice",
+    "cuisine": "Indo-Chinese",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "15 minutes",
+    "cook": "15 minutes",
+    "codes": [
+      "31d",
+      "32d",
+      "32d"
+    ],
+    "options": [
+      "fried rice",
+      "fried rice",
+      ""
+    ]
+  },
+  {
+    "name": "honey chilli potato",
+    "cuisine": "Indo-Chinese",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "SNACK",
+    "prep": "20 minutes",
+    "cook": "20 minutes",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "burnt garlic fried rice",
+    "cuisine": "Indo-Chinese",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31d",
+      "32d",
+      "32d"
+    ],
+    "options": [
+      "fried rice",
+      "fried rice",
+      ""
+    ]
+  },
+  {
+    "name": "chicken chowmein",
+    "cuisine": "Indo-Chinese",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/DINNER/SNACK",
+    "prep": "",
+    "cook": "",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "veg chowmein",
+    "cuisine": "Indo-Chinese",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER/SNACK",
+    "prep": "",
+    "cook": "",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "veg momos",
+    "cuisine": "Indo-Chinese",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/SNACK",
+    "prep": "30 minutes (plus resting time for the dough)",
+    "cook": "20 minutes",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "chicken momos",
+    "cuisine": "Indo-Chinese",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/DINNER/SNACK",
+    "prep": "30 minutes",
+    "cook": "20 minutes",
+    "codes": [
+      "31b",
+      "32b",
+      "32b"
+    ],
+    "options": [
+      "chicken curry + choice of carbs",
+      "chicken curry + choice of carbs",
+      ""
+    ]
+  },
+  {
+    "name": "paneer momos",
+    "cuisine": "Indo-Chinese",
+    "preference": "vegetarian",
+    "protein": "PANEER_DAIRY",
+    "time": "LUNCH/DINNER/SNACK",
+    "prep": "30 minutes",
+    "cook": "15 minutes",
+    "codes": [
+      "31a",
+      "31c",
+      "32a",
+      "32c",
+      "32a",
+      "32c"
+    ],
+    "options": [
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "paneer frankie",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "PANEER_DAIRY",
+    "time": "LUNCH/SNACK",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31c",
+      "32a",
+      "32c",
+      "32a",
+      "32c"
+    ],
+    "options": [
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "veg frankie",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/SNACK",
+    "prep": "",
+    "cook": "",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "chicken frankie",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/SNACK",
+    "prep": "15 minutes",
+    "cook": "20 minutes",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "margarita pizza",
+    "cuisine": "Italian",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER/SNACK",
+    "prep": "",
+    "cook": "",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "farmhouse pizza",
+    "cuisine": "Italian",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER/SNACK",
+    "prep": "30 minutes",
+    "cook": "15 minutes",
+    "codes": [],
+    "options": []
+  },
+  {
+    "name": "chicken dominator",
+    "cuisine": "Italian",
+    "preference": "non_vegetarian",
+    "protein": "CHICKEN",
+    "time": "LUNCH/DINNER/SNACK",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31b",
+      "32b",
+      "32b"
+    ],
+    "options": [
+      "chicken curry + choice of carbs",
+      "chicken curry + choice of carbs",
+      ""
+    ]
+  },
+  {
+    "name": "paneer rice bowl",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "PANEER_DAIRY",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31c",
+      "32a",
+      "32c",
+      "32a",
+      "32c"
+    ],
+    "options": [
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "tandoori fish",
+    "cuisine": "Mughali/kebab/tandoor",
+    "preference": "non_vegetarian",
+    "protein": "FISH_SEAFOOD",
+    "time": "LUNCH/DINNER",
+    "prep": "15 minutes (plus marination time)",
+    "cook": "20 minutes",
+    "codes": [
+      "31b",
+      "32b",
+      "32b"
+    ],
+    "options": [
+      "Grilled meat (chicken/mutton/fish) with choice of carbs",
+      "Grilled meat (chicken/mutton/fish) with choice of carbs",
+      ""
+    ]
+  },
+  {
+    "name": "soya chunk curry",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "TOFU_SOY",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "31c",
+      "31d",
+      "32a",
+      "32c",
+      "32d",
+      "32a",
+      "32c",
+      "32d"
+    ],
+    "options": [
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "tofu/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "Paneer/Soya chunks gravy item + choice of carbs",
+      "tofu/Soya chunks gravy item + choice of carbs",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "egg roll",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "eggetarian",
+    "protein": "EGGS",
+    "time": "LUNCH/SNACK",
+    "prep": "15 minutes",
+    "cook": "25 minutes",
+    "codes": [
+      "30b",
+      "30c"
+    ],
+    "options": [
+      "egg roll",
+      "egg roll"
+    ]
+  },
+  {
+    "name": "sindhi kadhi",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegetarian",
+    "protein": "NONE_LOW",
+    "time": "LUNCH/DINNER",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31a",
+      "32a",
+      "32a"
+    ],
+    "options": [
+      "kadhi chawal",
+      "kadhi chawal",
+      ""
+    ]
+  },
+  {
+    "name": "tofu bhurjee",
+    "cuisine": "North Indian/ Punjabi",
+    "preference": "vegan",
+    "protein": "TOFU_SOY",
+    "time": "BREAKFAST/SNACK",
+    "prep": "",
+    "cook": "",
+    "codes": [
+      "31d",
+      "32d",
+      "32d"
+    ],
+    "options": [
+      "tofu/Soya chunks gravy item + choice of carbs",
+      "tofu/Soya chunks gravy item + choice of carbs",
+      ""
+    ]
+  },
+  {
+    "name": "tofu curry",
+    "cuisine": "Indo-Chinese",
+    "preference": "vegan",
+    "protein": "LEGUMES",
+    "time": "LUNCH/DINNER",
+    "prep": "15 minutes",
+    "cook": "30 minutes",
+    "codes": [
+      "31d",
+      "32d",
+      "32d"
+    ],
+    "options": [
+      "tofu/Soya chunks gravy item + choice of carbs",
+      "tofu/Soya chunks gravy item + choice of carbs",
+      ""
+    ]
+  }
+]
